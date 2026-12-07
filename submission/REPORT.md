@@ -1,6 +1,6 @@
 # LAB 21 · Báo cáo (1 trang)
 
-Nhóm: Võ Thị Kim Huyền (cá nhân) · Máy: Colab Tesla T4 GPU (Bước 2–4) + Windows CPU (Bước 0–1 & smoke test) · Adapter: live do nhóm train (`adapters/n21-lora`)
+Nhóm: Võ Thị Kim Huyền (cá nhân) · Máy: Colab Tesla T4 GPU (Bước 2–4) + Kaggle Tesla T4 GPU (Bonus) + Windows CPU (Bước 0–1 & smoke test) · Adapter: live do nhóm train (`adapters/n21-lora`)
 Đường: LogiX (mặc định) · Model: `Qwen/Qwen3-0.6B`
 Repo: `K5-L3A-Track3-Day21-VoThiKimHuyen-2A202603679-LoRASFT` · Thành viên và đóng góp: xem `TEAM.md`
 Link adapter / GGUF: https://drive.google.com/drive/folders/10vHBK7jJ-BRvyReRMamTwJjjn_aGvhka?usp=sharing · Công cụ AI đã dùng: Antigravity (hướng dẫn từng bước, xử lý lỗi OOM/môi trường và kiểm tra deliverable; mọi số liệu chạy live từ `results/`)
@@ -42,7 +42,7 @@ Phép đo mới chạy với một cấu hình cố định, một seed train (`
 
 | File GGUF | Có `enable_thinking=False` (CP4) | `--no-template-kwargs` (`template_kwargs_sent=false`) | Format | `tok / solved` |
 |---|---:|---:|---:|---:|
-| trước export (HF · cùng 10 task) | `1.00` | `1.00` | `1.00` | `3405` |
+| trước export (HF · cùng 10 task) | `1.00` | `1.00` | `1.00` | — |
 | `n21-f16.gguf` (1198.2 MB) | `0.97` (`pass^1=0.99`) | **`0.30`** (`pass^1=0.40`) | `0.94` | `4262` |
 | `n21-Q4_K_M.gguf` (396.7 MB) | `0.93` (`pass^1=0.98`) | **`0.10`** (`pass^1=0.33`) | `0.89` | `5007` |
 
