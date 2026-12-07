@@ -1,6 +1,8 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: Cá nhân (Võ Thị Kim Huyền) · Lớp: L3A · Repo: K5-L3A-Track3-Day21-VoThiKimHuyen-2A202603679-LoRASFT
+Tên nhóm: Cá nhân (Võ Thị Kim Huyền)
+Lớp: L3A
+Repo: https://github.com/copengoknghek/K5-L3A-Track3-Day21-VoThiKimHuyen-2A202603679-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
