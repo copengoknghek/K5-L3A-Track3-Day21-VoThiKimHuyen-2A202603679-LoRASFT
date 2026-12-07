@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân (Võ Thị Kim Huyền) · Lớp: L3A · Repo: K5-L3A-Track3-Day21-VoThiKimHuyen-2A202603679-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Võ Thị Kim Huyền (trưởng nhóm) | 2A202603679 | Cá nhân — thực hiện CP1–CP4 và báo cáo | có |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## VoThiKimHuyen-2A202603679
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
+- Đã làm gì: Cài đặt môi trường, chạy kiểm thử 43 unit tests và hoàn thành Mask Audit kèm phân tích loss mask (CP1); chạy smoke test và huấn luyện live LoRA SFT trên `Qwen/Qwen3-0.6B` bằng Colab T4 (CP2); chạy đánh giá so sánh công bằng base (`zero`/`few`) vs adapted (`zero`) kèm regression check trên SQL (CP3); export merge + GGUF (`f16`, `Q8_0`, `Q4_K_M`), đo round-trip qua `llama-server` và tổng hợp báo cáo nộp bài (CP4).
+- Đóng góp: 100%
