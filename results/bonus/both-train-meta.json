@@ -1,0 +1,184 @@
+{
+ "config": {
+  "model_id": "Qwen/Qwen3-0.6B",
+  "contracts": [
+   "tool",
+   "sql"
+  ],
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": "all-linear",
+  "lr": 0.0002,
+  "epochs": 1.0,
+  "effective_batch": 8,
+  "batch_size": null,
+  "max_length": 1536,
+  "warmup_steps": 10,
+  "seed": 21,
+  "max_rows": null,
+  "out": "adapters/bonus-both",
+  "data": null,
+  "mask": "last"
+ },
+ "device": {
+  "device": "cuda",
+  "precision": "fp16",
+  "note": "Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)"
+ },
+ "dataset": {
+  "read": 1058,
+  "after_verdict_filter": 782,
+  "after_dedupe": 727,
+  "rows": 1407,
+  "tokens": 1224073,
+  "supervised_tokens": 46029,
+  "supervised_share": 0.0376
+ },
+ "trainable_params": 10092544,
+ "total_params": 606142464,
+ "steps": 176,
+ "wall_s": 846.5,
+ "loss_log": [
+  {
+   "step": 5,
+   "loss": 0.8039
+  },
+  {
+   "step": 10,
+   "loss": 0.3785
+  },
+  {
+   "step": 15,
+   "loss": 0.1625
+  },
+  {
+   "step": 20,
+   "loss": 0.2592
+  },
+  {
+   "step": 25,
+   "loss": 0.1563
+  },
+  {
+   "step": 30,
+   "loss": 0.066
+  },
+  {
+   "step": 35,
+   "loss": 0.0408
+  },
+  {
+   "step": 40,
+   "loss": 0.0615
+  },
+  {
+   "step": 45,
+   "loss": 0.0306
+  },
+  {
+   "step": 50,
+   "loss": 0.0216
+  },
+  {
+   "step": 55,
+   "loss": 0.029
+  },
+  {
+   "step": 60,
+   "loss": 0.0358
+  },
+  {
+   "step": 65,
+   "loss": 0.0183
+  },
+  {
+   "step": 70,
+   "loss": 0.0196
+  },
+  {
+   "step": 75,
+   "loss": 0.0158
+  },
+  {
+   "step": 80,
+   "loss": 0.0128
+  },
+  {
+   "step": 85,
+   "loss": 0.0257
+  },
+  {
+   "step": 90,
+   "loss": 0.0111
+  },
+  {
+   "step": 95,
+   "loss": 0.007
+  },
+  {
+   "step": 100,
+   "loss": 0.0169
+  },
+  {
+   "step": 105,
+   "loss": 0.0044
+  },
+  {
+   "step": 110,
+   "loss": 0.0036
+  },
+  {
+   "step": 115,
+   "loss": 0.0062
+  },
+  {
+   "step": 120,
+   "loss": 0.004
+  },
+  {
+   "step": 125,
+   "loss": 0.0066
+  },
+  {
+   "step": 130,
+   "loss": 0.0015
+  },
+  {
+   "step": 135,
+   "loss": 0.0038
+  },
+  {
+   "step": 140,
+   "loss": 0.001
+  },
+  {
+   "step": 145,
+   "loss": 0.0013
+  },
+  {
+   "step": 150,
+   "loss": 0.0023
+  },
+  {
+   "step": 155,
+   "loss": 0.0049
+  },
+  {
+   "step": 160,
+   "loss": 0.0081
+  },
+  {
+   "step": 165,
+   "loss": 0.0097
+  },
+  {
+   "step": 170,
+   "loss": 0.0028
+  },
+  {
+   "step": 175,
+   "loss": 0.0011
+  }
+ ]
+}
